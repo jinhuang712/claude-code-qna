@@ -52,8 +52,8 @@
   .nav-links a { color:var(--ink-soft); text-decoration:none; font-size:15px; font-weight:500; transition:color .15s; }
   .nav-links a:hover { color:var(--ink); }
   .lang-toggle { display:inline-flex; gap:2px; border:1px solid var(--border); border-radius:8px; padding:3px; background:var(--cream-soft); }
-  .lang-toggle button { border:none; background:none; cursor:pointer; font-family:var(--sans); font-size:13px; font-weight:600; padding:4px 10px; border-radius:6px; color:var(--ink-faint); transition:all .15s; }
-  .lang-toggle button.active { background:var(--ink); color:var(--cream); }
+  .lang-toggle a { border:none; background:none; cursor:pointer; text-decoration:none; display:inline-block; font-family:var(--sans); font-size:13px; font-weight:600; padding:4px 10px; border-radius:6px; color:var(--ink-faint); transition:all .15s; }
+  .lang-toggle a.active { background:var(--ink); color:var(--cream); }
 
   /* ── Hero ── */
   .hero { padding:104px 0 80px; text-align:center; }
@@ -218,7 +218,7 @@
     <a class="brand" href="#"><span class="brand-mark"><span class="qm">Q</span>n<span class="qm">A</span></span><span class="brand-name">claude-code-qna</span></a>
     <div class="nav-links">
       <a href="#problem">Why</a><a href="#features">Features</a><a href="#how">How it works</a><a href="#install">Install</a>
-      <span class="lang-toggle"><button class="active">EN</button><button>中</button></span>
+      <span class="lang-toggle"><a href="index.html" class="active">EN</a><a href="index.zh.html">中</a></span>
     </div>
   </div>
 </nav>
